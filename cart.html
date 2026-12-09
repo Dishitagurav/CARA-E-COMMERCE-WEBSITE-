@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart - Cara</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+<section id="header">
+  <a href="index.html" class="logo">CARA</a>
+  <nav><ul id="navbar">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="shop.html">Shop</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a class="active" href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a></li>
+    <li id="close"><i class="fa-solid fa-xmark"></i></li>
+  </ul></nav>
+  <div id="mobile"><i id="bar" class="fa-solid fa-bars"></i></div>
+</section>
+
+<section id="page-header">
+  <h2>#cart</h2>
+  <p>Your shopping bag</p>
+</section>
+
+<section class="section-p1">
+  <div class="cart-table">
+    <table width="100%">
+      <thead><tr><th>Remove</th><th>Image</th><th>Product</th><th>Price</th><th>Quantity</th><th>Subtotal</th></tr></thead>
+      <tbody id="cart-items"></tbody>
+    </table>
+  </div>
+</section>
+
+<section id="cart-total" class="section-p1">
+  <h3>Cart Totals</h3>
+  <p>Subtotal: $<span id="subtotal">0</span></p>
+  <h4>Total: $<span id="total">0</span></h4>
+  <button class="normal" onclick="alert('Checkout feature coming soon!')">Proceed To Checkout</button>
+</section>
+
+<footer class="section-p1">
+  <div class="col"><a href="index.html" class="logo">CARA</a><h4>Contact</h4><p>Mumbai, India</p></div>
+  <div class="col"><h4>About</h4><a href="about.html">About Us</a><a href="contact.html">Contact Us</a></div>
+  <div class="col"><h4>My Account</h4><a href="shop.html">Shop</a><a href="cart.html">View Cart</a></div>
+  <div class="copyright"><p>© 2026 Cara. All Rights Reserved.</p></div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+function renderCart() {
+  const cart = JSON.parse(localStorage.getItem("caraCart") || "[]");
+  const body = document.getElementById("cart-items");
+  let total = 0;
+
+  body.innerHTML = cart.map((item, index) => {
+    const subtotal = item.price * item.quantity;
+    total += subtotal;
+    return `<tr>
+      <td><button onclick="removeItem(${index})">X</button></td>
+      <td><img class="cart-image" src="${item.image}" alt="${item.name}"></td>
+      <td>${item.name}</td>
+      <td>$${item.price}</td>
+      <td>${item.quantity}</td>
+      <td>$${subtotal}</td>
+    </tr>`;
+  }).join("");
+
+  if (!cart.length) body.innerHTML = '<tr><td colspan="6">Your cart is empty.</td></tr>';
+  document.getElementById("subtotal").textContent = total;
+  document.getElementById("total").textContent = total;
+}
+
+function removeItem(index) {
+  const cart = JSON.parse(localStorage.getItem("caraCart") || "[]");
+  cart.splice(index, 1);
+  localStorage.setItem("caraCart", JSON.stringify(cart));
+  renderCart();
+}
+renderCart();
+</script>
+</body>
+</html>
