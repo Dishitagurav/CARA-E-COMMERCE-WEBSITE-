@@ -4,56 +4,130 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact - Cara</title>
+  <title>Contact Us - CARA</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
+
+<!-- Header -->
 <section id="header">
   <a href="index.html" class="logo">CARA</a>
-  <nav><ul id="navbar">
-    <li><a href="index.html">Home</a></li><li><a href="shop.html">Shop</a></li>
-    <li><a href="blog.html">Blog</a></li><li><a href="about.html">About</a></li>
-    <li><a class="active" href="contact.html">Contact</a></li>
-    <li><a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a></li>
-    <li id="close"><i class="fa-solid fa-xmark"></i></li>
-  </ul></nav>
-  <div id="mobile"><i id="bar" class="fa-solid fa-bars"></i></div>
+  <nav>
+    <ul id="navbar">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a class="active" href="contact.html">Contact</a></li>
+      <li><a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a></li>
+      <li id="close"><i class="fa-solid fa-xmark"></i></li>
+    </ul>
+  </nav>
+  <div id="mobile">
+    <i id="bar" class="fa-solid fa-bars"></i>
+  </div>
 </section>
 
-<section id="page-header"><h2>#Let'sTalk</h2><p>We would love to hear from you!</p></section>
+<!-- Page Header -->
+<section id="page-header">
+  <h2>#Let'sTalk</h2>
+  <p>We would love to hear from you!</p>
+</section>
 
+<!-- Contact Information -->
 <section class="section-p1 contact-content">
-  <div>
-    <h4>Get In Touch</h4>
+
+  <div class="contact-info">
+    <h4>GET IN TOUCH</h4>
     <h2>Visit our store or send us a message</h2>
-    <p><i class="fa-solid fa-location-dot"></i> Mumbai, India</p>
-    <p><i class="fa-solid fa-envelope"></i> support@cara.example</p>
-    <p><i class="fa-solid fa-clock"></i> Monday - Saturday, 10:00 - 18:00</p>
+    <p>Have a question about our collection or your shopping experience? Feel free to contact us.</p>
+
+    <div class="contact-detail">
+      <i class="fa-solid fa-location-dot"></i>
+      <div>
+        <h4>Address</h4>
+        <p>Mumbai, India</p>
+      </div>
+    </div>
+
+    <div class="contact-detail">
+      <i class="fa-solid fa-envelope"></i>
+      <div>
+        <h4>Email Support</h4>
+        <p>Contact us through the message form.</p>
+      </div>
+    </div>
+
+    <div class="contact-detail">
+      <i class="fa-solid fa-clock"></i>
+      <div>
+        <h4>Working Hours</h4>
+        <p>Monday - Saturday</p>
+        <p>10:00 AM - 6:00 PM</p>
+      </div>
+    </div>
   </div>
 
+  <!-- Contact Form -->
   <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you! Your message has been received.'); this.reset();">
+
+    <h3>Send Us a Message</h3>
+
     <input type="text" placeholder="Your Name" required>
+
     <input type="email" placeholder="Your Email" required>
+
     <input type="text" placeholder="Subject" required>
+
     <textarea rows="6" placeholder="Your Message" required></textarea>
-    <button class="normal">Submit</button>
+
+    <button type="submit" class="normal">Submit Message</button>
+
   </form>
+
 </section>
 
+<!-- Newsletter -->
 <section id="newsletter" class="section-p1">
-  <div><h4>Sign Up For Newsletters</h4><p>Get updates about our latest shop and <span>special offers.</span></p></div>
+  <div>
+    <h4>Sign Up For Newsletters</h4>
+    <p>Get updates about our latest shop and
+      <span>special offers.</span>
+    </p>
+  </div>
+
   <form class="form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
-    <input type="email" placeholder="Your email address" required><button class="normal">Sign Up</button>
+    <input type="email" placeholder="Your email address" required>
+    <button class="normal">Sign Up</button>
   </form>
 </section>
 
+<!-- Footer -->
 <footer class="section-p1">
-  <div class="col"><a href="index.html" class="logo">CARA</a><h4>Contact</h4><p>Mumbai, India</p></div>
-  <div class="col"><h4>About</h4><a href="about.html">About Us</a><a href="contact.html">Contact Us</a></div>
-  <div class="col"><h4>My Account</h4><a href="shop.html">Shop</a><a href="cart.html">View Cart</a></div>
-  <div class="copyright"><p>© 2026 Cara. All Rights Reserved.</p></div>
+  <div class="col">
+    <a href="index.html" class="logo">CARA</a>
+    <h4>Contact</h4>
+    <p>Mumbai, India</p>
+  </div>
+
+  <div class="col">
+    <h4>About</h4>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact Us</a>
+  </div>
+
+  <div class="col">
+    <h4>My Account</h4>
+    <a href="shop.html">Shop</a>
+    <a href="cart.html">View Cart</a>
+  </div>
+
+  <div class="copyright">
+    <p>© 2026 CARA. All Rights Reserved.</p>
+  </div>
 </footer>
+
 <script src="script.js"></script>
 </body>
 </html>
