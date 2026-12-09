@@ -826,3 +826,65 @@ button:hover {
     font-size: 26px;
   }
 }
+
+/* Blog Page Styling */
+.blog-content {
+  max-width: 1100px;
+  margin: 40px auto;
+}
+
+.blog-post {
+  background: #f7f1e9;
+  padding: 30px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  border-left: 4px solid #9b765b;
+  box-shadow: 0 5px 18px rgba(70, 48, 30, 0.07);
+  transition: 0.3s ease;
+}
+
+.blog-post:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(70, 48, 30, 0.12);
+}
+
+.blog-post h2 {
+  color: #4b3528;
+  font-size: 24px;
+  margin: 12px 0;
+}
+
+.blog-post p {
+  color: #6b5a4b;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.blog-post .blog-date {
+  color: #9b765b;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.blog-post a {
+  color: #795b45;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.blog-post a:hover {
+  color: #4b3528;
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .blog-post {
+    padding: 20px;
+  }
+
+  .blog-post h2 {
+    font-size: 20px;
+  }
+}
+
