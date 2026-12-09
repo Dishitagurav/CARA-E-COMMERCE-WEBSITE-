@@ -1,255 +1,136 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Shop - Ecommerce</title>
-
-    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" />
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cara - Online Shopping</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
-
 <body>
 
-    <section id="header">
-        <a href="#"><img src="img/logo.png" class="logo" alt=""></a>
+<!-- Header -->
+<section id="header">
+  <a href="#" class="logo">CARA</a>
+  <nav>
+    <ul id="navbar">
+      <li><a class="active" href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a></li>
+      <li id="close"><i class="fa-solid fa-xmark"></i></li>
+    </ul>
+  </nav>
+  <div id="mobile">
+    <i id="bar" class="fa-solid fa-bars"></i>
+  </div>
+</section>
 
-        <div>
-            <ul id="navbar">
-                <li><a class="active" href="index.html">Home</a></li>
-                <li><a href="shop.html">Shop</a></li>
-                <li><a href="blog.html">Blog</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                <li id="lg-bag"><a href="cart.html"><i class="far fa-shopping-bag"></i></a></li>
-                <a href="#" id="close"><i class="far fa-times"></i></a>
-            </ul>
-        </div>
-
-        <div id="mobile">
-            <a href="cart.html"><i class="far fa-shopping-bag"></i></a>
-            <i id="bar" class="fas fa-outdent"></i>
-        </div>
-    </section>
-
-<!-- Hero Section -->
-
+<!-- Hero -->
 <section id="hero">
-    <h4>Trade-in-offer</h4>
-    <h2>Super value deals</h2>
-    <h1>On all products</h1>
-    <p>Save more with coupons & up to 70% off!</p>
-    <button>Shop Now</button>
+  <h4>Trade-in-offer</h4>
+  <h2>Super Value Deals</h2>
+  <h1>On All Products</h1>
+  <p>Save more with coupons and up to 70% off!</p>
+  <button onclick="location.href='shop.html'">Shop Now</button>
 </section>
-    
-<!-- Features Section -->
 
+<!-- Features -->
 <section id="feature" class="section-p1">
+  <div class="fe-box"><h6>Free Shipping</h6></div>
+  <div class="fe-box"><h6>Online Order</h6></div>
+  <div class="fe-box"><h6>Save Money</h6></div>
+  <div class="fe-box"><h6>Promotions</h6></div>
+  <div class="fe-box"><h6>Happy Sell</h6></div>
+  <div class="fe-box"><h6>24/7 Support</h6></div>
+</section>
 
-    <div class="fe-box">
-        <img src="img/features/f1.png" alt="">
-        <h6>Free Shipping</h6>
-    </div>
-
-    <div class="fe-box">
-        <img src="img/features/f2.png" alt="">
-        <h6>Online Order</h6>
-    </div>
-
-    <div class="fe-box">
-        <img src="img/features/f3.png" alt="">
-        <h6>Save Money</h6>
-    </div>
-
-    <div class="fe-box">
-        <img src="img/features/f4.png" alt="">
-        <h6>Promotions</h6>
-    </div>
-
-    <div class="fe-box">
-        <img src="img/features/f5.png" alt="">
-        <h6>Happy Sell</h6>
-    </div>
-
-    <div class="fe-box">
-        <img src="img/features/f6.png" alt="">
-        <h6>24/7 Support</h6>
-    </div>
-
-    </section>
-    
 <!-- Featured Products -->
-
 <section id="product1" class="section-p1">
-    <h2>Featured Products</h2>
-    <p>Summer Collection New Modern Design</p>
-
-    <div class="pro-container">
-
-        <div class="pro">
-            <img src="img/products/f1.jpg" alt="">
-            <div class="des">
-                <span>adidas</span>
-                <h5>Cartoon Astronaut T-Shirts</h5>
-                <div class="star">
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                </div>
-                <h4>$78</h4>
-            </div>
-            <a href="#"><i class="fal fa-shopping-cart cart"></i></a>
-        </div>
-
-        <div class="pro">
-            <img src="img/products/f2.jpg" alt="">
-            <div class="des">
-                <span>adidas</span>
-                <h5>Cartoon Astronaut T-Shirts</h5>
-                <div class="star">
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                </div>
-                <h4>$78</h4>
-            </div>
-            <a href="#"><i class="fal fa-shopping-cart cart"></i></a>
-        </div>
-
-        <div class="pro">
-            <img src="img/products/f3.jpg" alt="">
-            <div class="des">
-                <span>adidas</span>
-                <h5>Cartoon Astronaut T-Shirts</h5>
-                <div class="star">
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                </div>
-                <h4>$78</h4>
-            </div>
-            <a href="#"><i class="fal fa-shopping-cart cart"></i></a>
-        </div>
-
-        <div class="pro">
-            <img src="img/products/f4.jpg" alt="">
-            <div class="des">
-                <span>adidas</span>
-                <h5>Cartoon Astronaut T-Shirts</h5>
-                <div class="star">
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                </div>
-                <h4>$78</h4>
-            </div>
-            <a href="#"><i class="fal fa-shopping-cart cart"></i></a>
-        </div>
-
-    </div>
+  <h2>Featured Products</h2>
+  <p>Summer Collection New Modern Design</p>
+  <div class="pro-container" id="featured-products"></div>
 </section>
-    
-<!-- Call To Action Banner -->
 
-<section id="banner" class="section-m1">
-    <h4>Repair Services</h4>
-    <h2>Up to <span>70% Off</span> - All t-Shirts & Accessories</h2>
-    <button class="normal">Explore More</button>
+<!-- Banner -->
+<section id="banner">
+  <h4>Repair Services</h4>
+  <h2>Up to 70% Off - All T-Shirts & Accessories</h2>
+  <button class="normal" onclick="location.href='shop.html'">Explore More</button>
 </section>
-    
-<!-- New Arrival Products -->
 
+<!-- New Arrivals -->
 <section id="product1" class="section-p1">
-    <h2>New Arrivals</h2>
-    <p>Summer Collection New Modern Design</p>
-
-    <div class="pro-container">
-
-        <div class="pro">
-            <img src="img/products/n1.jpg" alt="">
-            <div class="des">
-                <span>adidas</span>
-                <h5>Cartoon Astronaut T-Shirts</h5>
-                <div class="star">
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                </div>
-                <h4>$78</h4>
-            </div>
-            <a href="#"><i class="fal fa-shopping-cart cart"></i></a>
-        </div>
-
-        <div class="pro">
-            <img src="img/products/n2.jpg" alt="">
-            <div class="des">
-                <span>adidas</span>
-                <h5>Cartoon Astronaut T-Shirts</h5>
-                <div class="star">
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                </div>
-                <h4>$78</h4>
-            </div>
-            <a href="#"><i class="fal fa-shopping-cart cart"></i></a>
-        </div>
-
-        <div class="pro">
-            <img src="img/products/n3.jpg" alt="">
-            <div class="des">
-                <span>adidas</span>
-                <h5>Cartoon Astronaut T-Shirts</h5>
-                <div class="star">
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                </div>
-                <h4>$78</h4>
-            </div>
-            <a href="#"><i class="fal fa-shopping-cart cart"></i></a>
-        </div>
-
-        <div class="pro">
-            <img src="img/products/n4.jpg" alt="">
-            <div class="des">
-                <span>adidas</span>
-                <h5>Cartoon Astronaut T-Shirts</h5>
-                <div class="star">
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                </div>
-                <h4>$78</h4>
-            </div>
-            <a href="#"><i class="fal fa-shopping-cart cart"></i></a>
-        </div>
-
-    </div>
+  <h2>New Arrivals</h2>
+  <p>New Summer Collection</p>
+  <div class="pro-container" id="new-products"></div>
 </section>
-    
-    <script src="script.js"></script>
 
+<!-- Promotional Banners -->
+<section id="sm-banner" class="section-p1">
+  <div class="banner-box">
+    <h4>Crazy Deals</h4>
+    <h2>Buy 1 Get 1 Free</h2>
+    <span>Best classic styles are on sale</span>
+    <button class="white" onclick="location.href='shop.html'">Learn More</button>
+  </div>
+  <div class="banner-box banner-box2">
+    <h4>Spring / Summer</h4>
+    <h2>Upcoming Season</h2>
+    <span>Explore the latest collection</span>
+    <button class="white" onclick="location.href='shop.html'">Collection</button>
+  </div>
+</section>
+
+<section id="banner3">
+  <div class="banner-box"><h2>SEASONAL SALE</h2><h3>Winter Collection -50% OFF</h3></div>
+  <div class="banner-box banner-box2"><h2>NEW FOOTWEAR</h2><h3>Spring / Summer Collection</h3></div>
+  <div class="banner-box banner-box3"><h2>T-SHIRTS</h2><h3>New Trendy Prints</h3></div>
+</section>
+
+<!-- Newsletter -->
+<section id="newsletter" class="section-p1">
+  <div>
+    <h4>Sign Up For Newsletters</h4>
+    <p>Get updates about our latest shop and <span>special offers.</span></p>
+  </div>
+  <form class="form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+    <input type="email" placeholder="Your email address" required>
+    <button class="normal">Sign Up</button>
+  </form>
+</section>
+
+<!-- Footer -->
+<footer class="section-p1">
+  <div class="col">
+    <a href="#" class="logo">CARA</a>
+    <h4>Contact</h4>
+    <p><strong>Address:</strong> Mumbai, India</p>
+    <p><strong>Phone:</strong> +91 9876543210</p>
+    <p><strong>Hours:</strong> 10:00 - 18:00, Mon - Sat</p>
+  </div>
+  <div class="col">
+    <h4>About</h4>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Terms & Conditions</a>
+  </div>
+  <div class="col">
+    <h4>My Account</h4>
+    <a href="#">Sign In</a>
+    <a href="cart.html">View Cart</a>
+    <a href="#">My Wishlist</a>
+    <a href="#">Help</a>
+  </div>
+  <div class="copyright">
+    <p>© 2026 Cara. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
