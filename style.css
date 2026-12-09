@@ -413,4 +413,27 @@ footer a:hover { color: #088178; }
     height: auto;
     display: block;
 }
+/* StyleAura Theme - Header */
 
+#header {
+    background-color: #f5eee6;
+    box-shadow: 0 5px 15px rgba(60, 40, 30, 0.08);
+}
+
+#header .logo {
+    color: #49352d;
+}
+
+#navbar li a {
+    color: #49352d;
+}
+
+#navbar li a:hover,
+#navbar li a.active {
+    color: #a66b59;
+}
+
+#navbar li a.active::after,
+#navbar li a:hover::after {
+    background-color: #a66b59;
+}
