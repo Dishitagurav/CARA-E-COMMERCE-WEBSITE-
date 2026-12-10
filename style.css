@@ -1234,3 +1234,37 @@ footer .copyright {
     }
    }
    
+/* MOBILE MENU CLOSE BUTTON FIX */
+@media (max-width: 768px) {
+    #navbar {
+        z-index: 1001;
+    }
+
+    #close {
+        top: 22px;
+        right: 22px;
+        left: auto;
+        width: 35px;
+        height: 35px;
+        border: none;
+        background: transparent;
+        font-size: 28px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* FEATURES - TWO COLUMNS */
+    #feature {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        justify-content: center;
+    }
+
+    .fe-box {
+        width: 100%;
+        margin: 0;
+    }
+}
+
