@@ -487,15 +487,15 @@ button.normal:hover,
 }
 
 #banner3 .banner-box:nth-child(1) {
-    background-image: linear-gradient(#0004, #0004), url("img/banner/b1.jpg");
+    background-image: linear-gradient(#0004, #0004), url("img/banner/A1.jpg");
 }
 
 #banner3 .banner-box:nth-child(2) {
-    background-image: linear-gradient(#0004, #0004), url("img/banner/b2.jpg");
+    background-image: linear-gradient(#0004, #0004), url("img/banner/A2.jpg");
 }
 
 #banner3 .banner-box:nth-child(3) {
-    background-image: linear-gradient(#0004, #0004), url("img/banner/b3.jpg");
+    background-image: linear-gradient(#0004, #0004), url("img/banner/A3.jpg");
 }
 
 #banner3 .banner-box h2 {
