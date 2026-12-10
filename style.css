@@ -1161,3 +1161,101 @@ footer .copyright {
     }
    }
    
+/* ===== CARA FINAL FIXES ===== */
+
+/* HERO - remove old StyleAura banner for now */
+#hero {
+    background-image: none !important;
+    background-color: #eee5d9;
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.hero-content {
+    background: transparent;
+    max-width: 550px;
+    padding: 25px;
+}
+
+.hero-shop-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 14px 28px;
+    background: #24211e;
+    color: white;
+    border-radius: 4px;
+}
+
+/* FEATURE CARDS */
+#feature {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.fe-box {
+    width: 100%;
+    margin: 0;
+    padding: 15px;
+    background: #fff;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.fe-box img {
+    width: 100%;
+    max-width: 160px;
+    height: 100px;
+    object-fit: contain;
+}
+
+/* Hide duplicate titles if already written inside feature images */
+.fe-box h6 {
+    display: none;
+}
+
+/* PRODUCT CARDS */
+.pro .cart {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pro .cart i {
+    font-size: 0;
+}
+
+.pro .cart i::before {
+    content: "🛍";
+    font-size: 20px;
+    font-style: normal;
+}
+
+.pro img {
+    object-fit: cover;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    #hero {
+        min-height: 55vh;
+        padding: 20px;
+    }
+
+    #feature {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .fe-box {
+        padding: 10px;
+    }
+
+    .fe-box img {
+        max-width: 130px;
+        height: 90px;
+    }
+}
+
