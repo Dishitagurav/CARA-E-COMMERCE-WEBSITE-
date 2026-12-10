@@ -459,6 +459,31 @@ button.normal:hover,
 .banner-box2 {
     background: #e7d8ca;
 }
+/* PROMOTIONAL BANNER IMAGES */
+
+#sm-banner .banner-box:first-child {
+    background:
+      linear-gradient(#0005, #0005),
+      url("img/banner/f1.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+#sm-banner .banner-box2 {
+    background:
+      linear-gradient(#0005, #0005),
+      url("img/banner/f2.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+#sm-banner .banner-box h4,
+#sm-banner .banner-box h2,
+#sm-banner .banner-box span {
+    color: white;
+}
 
 
 /* THIRD BANNER SECTION */
