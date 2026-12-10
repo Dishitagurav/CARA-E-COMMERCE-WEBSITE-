@@ -1259,3 +1259,41 @@ footer .copyright {
     }
 }
 
+/* PERMANENTLY REMOVE STYLEAURA IMAGE */
+
+#hero {
+    background: #eee5d9 !important;
+    background-image: none !important;
+    background-size: auto !important;
+    background-position: initial !important;
+    min-height: 75vh;
+}
+
+#hero::before,
+#hero::after {
+    background-image: none !important;
+    content: none !important;
+}
+
+#hero .hero-content {
+    display: block !important;
+    background: transparent !important;
+    max-width: 550px;
+    padding: 30px;
+}
+
+#hero .hero-content h1,
+#hero .hero-content h2,
+#hero .hero-content h4,
+#hero .hero-content p {
+    color: #24211e;
+}
+
+#hero .hero-shop-btn {
+    display: inline-block;
+    background: #24211e;
+    color: white;
+    padding: 14px 28px;
+    margin-top: 15px;
+}
+
