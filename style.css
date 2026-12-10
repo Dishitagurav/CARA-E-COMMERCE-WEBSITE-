@@ -174,7 +174,7 @@ button.normal:hover,
     height: 460px;
     width: 100%;
     background-color: var(--beige);
-    background-image: none !important;
+   
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -1376,4 +1376,21 @@ footer .copyright {
 
 .pro .cart svg {
     display: block;
+}
+/* DESKTOP HERO IMAGE */
+#hero {
+    background-image: url("img/banner/hero-desktop.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* MOBILE HERO IMAGE */
+@media (max-width: 477px) {
+    #hero {
+        background-image: url("img/banner/hero-mobile.jpg");
+        background-position: center;
+        background-size: cover;
+        min-height: 600px;
+    }
 }
