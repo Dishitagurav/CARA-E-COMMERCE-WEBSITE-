@@ -501,20 +501,11 @@ function setupContactForm() {
 
 // ==================== INITIALIZE WEBSITE ====================
 
-document.addEventListener("DOMContentLoaded", function() {
 
-  renderProducts();
-
-  renderProductDetails();
-
-  renderCart();
-
-  setupMobileNavigation();
-
-  setupCheckout();
-
-  setupNewsletter();
-
-  setupContactForm();
-
-});
+renderProducts();
+renderProductDetails();
+renderCart();
+setupMobileNavigation();
+setupCheckout();
+setupNewsletter();
+setupContactForm();
