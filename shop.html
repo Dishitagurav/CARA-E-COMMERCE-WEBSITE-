@@ -1,106 +1,100 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shop - Cara</title>
+  <meta name="description" content="Explore the latest everyday fashion collection at CARA.">
+  <title>Shop - CARA</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 
-<!-- Header -->
-<section id="header">
-  <a href="index.html" class="logo">CARA</a>
-  <nav>
-    <ul id="navbar">
-      <li><a href="index.html">Home</a></li>
-      <li><a class="active" href="shop.html">Shop</a></li>
-      <li><a href="blog.html">Blog</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="contact.html">Contact</a></li>
-      <li><a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a></li>
-      <li id="close"><i class="fa-solid fa-xmark"></i></li>
-    </ul>
-  </nav>
-  <div id="mobile"><i id="bar" class="fa-solid fa-bars"></i></div>
-</section>
-
-<!-- Shop Banner -->
-<section id="page-header">
-  <h2>#stayhome</h2>
-  <p>Save more with coupons & up to 70% off!</p>
-</section>
-
-<!-- Products -->
-<section id="product1" class="section-p1">
-  <h2>Our Collection</h2>
-  <p>Explore Our Latest Fashion Collection</p>
-  <div class="pro-container" id="shop-products"></div>
-</section>
-
-<!-- Pagination -->
-<section id="pagination">
-  <a href="shop.html">1</a>
-  <a href="shop.html">2</a>
-  <a href="shop.html"><i class="fa-solid fa-arrow-right"></i></a>
-</section>
-
-<!-- Newsletter -->
-<section id="newsletter" class="section-p1">
-  <div>
-    <h4>Sign Up For Newsletters</h4>
-    <p>Get updates about our latest shop and <span>special offers.</span></p>
-  </div>
-  <form class="form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
-    <input type="email" placeholder="Your email address" required>
-    <button class="normal">Sign Up</button>
-  </form>
-</section>
-
-<!-- Footer -->
-<footer class="section-p1">
-  <div class="col">
+  <!-- HEADER -->
+  <section id="header">
     <a href="index.html" class="logo">CARA</a>
-    <h4>Contact</h4>
-    <p><strong>Address:</strong> Mumbai, India</p>
-    <p><strong>Phone:</strong> +91 9876543210</p>
-    <p><strong>Hours:</strong> 10:00 - 18:00, Mon - Sat</p>
-  </div>
-  <div class="col">
-    <h4>About</h4>
-    <a href="about.html">About Us</a>
-    <a href="contact.html">Contact Us</a>
-    <a href="#">Privacy Policy</a>
-  </div>
-  <div class="col">
-    <h4>My Account</h4>
-    <a href="#">Sign In</a>
-    <a href="cart.html">View Cart</a>
-    <a href="#">Help</a>
-  </div>
-  <div class="copyright">
-    <p>© 2026 Cara. All Rights Reserved.</p>
-  </div>
-</footer>
 
-<script src="script.js"></script>
-<script>
-const shopProducts = document.getElementById("shop-products");
-if (shopProducts) {
-  shopProducts.innerHTML = products.map((product, index) => `
-    <div class="pro" onclick="location.href='sproduct.html?id=${index}'">
-      <img src="${product.image}" alt="${product.name}">
-      <div class="des">
-        <span>Cara</span>
-        <h5>${product.name}</h5>
-        <div class="star">★★★★★</div>
-        <h4>$${product.price}</h4>
-      </div>
+    <div>
+      <ul id="navbar">
+        <li><button id="close" aria-label="Close menu">×</button></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="shop.html">Shop</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      </ul>
     </div>
-  `).join("");
-}
-</script>
+
+    <div id="mobile">
+      <a href="cart.html">Cart</a>
+      <button id="bar" aria-label="Open menu">☰</button>
+    </div>
+  </section>
+
+  <!-- PAGE BANNER -->
+  <section id="page-header">
+    <h2>Explore Our Collection</h2>
+    <p>Discover styles that match your everyday look.</p>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="product1" class="section-p1">
+
+    <h2>All Products</h2>
+    <p>Find Your Favourite Style</p>
+
+    <div class="pro-container" id="shop-products">
+      <!-- Products will load through script.js -->
+    </div>
+
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section id="newsletter" class="section-p1">
+
+    <div>
+      <h4>Sign Up For Newsletter</h4>
+      <p>Get updates about our latest collections and offers.</p>
+    </div>
+
+    <form class="newsletter-form">
+      <input type="email" placeholder="Your email address" required>
+      <button type="submit" class="normal">Sign Up</button>
+    </form>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="section-p1">
+
+    <div class="col">
+      <h2 class="logo">CARA</h2>
+      <h4>Contact</h4>
+      <p><strong>Location:</strong> Mumbai, India</p>
+      <p><strong>Enquiries:</strong> Use our contact form</p>
+    </div>
+
+    <div class="col">
+      <h4>About</h4>
+      <a href="about.html">About Us</a>
+      <a href="blog.html">Style Journal</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+    <div class="col">
+      <h4>My Account</h4>
+      <a href="cart.html">View Cart</a>
+      <a href="shop.html">Continue Shopping</a>
+    </div>
+
+    <div class="copyright">
+      <p>© 2026 CARA. All Rights Reserved.</p>
+    </div>
+
+  </footer>
+
+  <script src="script.js"></script>
 
 </body>
 </html>
