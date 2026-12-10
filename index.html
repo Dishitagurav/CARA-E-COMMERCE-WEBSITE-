@@ -1,131 +1,187 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CARA - Online Shopping</title>
+  <meta name="description" content="Discover everyday fashion and new-season styles at CARA.">
+  <title>CARA - Home</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 
-<!-- Header -->
-<section id="header">
-  <a href="#" class="logo">CARA</a>
-  <nav>
-    <ul id="navbar">
-      <li><a class="active" href="index.html">Home</a></li>
-      <li><a href="shop.html">Shop</a></li>
-      <li><a href="blog.html">Blog</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="contact.html">Contact</a></li>
-      <li><a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a></li>
-      <li id="close"><i class="fa-solid fa-xmark"></i></li>
-    </ul>
-  </nav>
-  <div id="mobile">
-    <i id="bar" class="fa-solid fa-bars"></i>
-  </div>
-</section>
+  <!-- HEADER -->
+  <section id="header">
+    <a href="index.html" class="logo">CARA</a>
 
-<!-- Hero -->
-<section id="hero">
-  <img src="img/hero4.png" alt="CARA New Collection" class="hero-banner">
-</section>
+    <div>
+      <ul id="navbar">
+        <li><button id="close" aria-label="Close menu">×</button></li>
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      </ul>
+    </div>
 
-<!-- Features -->
-<section id="feature" class="section-p1">
-  <div class="fe-box"><h6>Free Shipping</h6></div>
-  <div class="fe-box"><h6>Online Order</h6></div>
-  <div class="fe-box"><h6>Save Money</h6></div>
-  <div class="fe-box"><h6>Promotions</h6></div>
-  <div class="fe-box"><h6>Happy Sell</h6></div>
-  <div class="fe-box"><h6>24/7 Support</h6></div>
-</section>
+    <div id="mobile">
+      <a href="cart.html">Cart</a>
+      <button id="bar" aria-label="Open menu">☰</button>
+    </div>
+  </section>
 
-<!-- Featured Products -->
-<section id="product1" class="section-p1">
-  <h2>Featured Products</h2>
-  <p>Summer Collection New Modern Design</p>
-  <div class="pro-container" id="featured-products"></div>
-</section>
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-content">
+      <p>New Season Collection</p>
+      <h2>Discover Your</h2>
+      <h1>Everyday Style</h1>
+      <h4>Explore the latest fashion collection at CARA.</h4>
+      <a href="shop.html" class="normal">Shop Now</a>
+    </div>
+  </section>
 
-<!-- Banner -->
-<section id="banner">
-  <h4>Repair Services</h4>
-  <h2>Up to 70% Off - All T-Shirts & Accessories</h2>
-  <button class="normal" onclick="location.href='shop.html'">Explore More</button>
-</section>
+  <!-- FEATURES -->
+  <section id="feature" class="section-p1">
 
-<!-- New Arrivals -->
-<section id="product1" class="section-p1">
-  <h2>New Arrivals</h2>
-  <p>New Summer Collection</p>
-  <div class="pro-container" id="new-products"></div>
-</section>
+    <div class="fe-box">
+      <img src="img/features/freeshipping.png" alt="Free Shipping">
+      <h6>Free Shipping</h6>
+    </div>
 
-<!-- Promotional Banners -->
-<section id="sm-banner" class="section-p1">
-  <div class="banner-box">
-    <h4>Crazy Deals</h4>
-    <h2>Buy 1 Get 1 Free</h2>
-    <span>Best classic styles are on sale</span>
-    <button class="white" onclick="location.href='shop.html'">Learn More</button>
-  </div>
-  <div class="banner-box banner-box2">
-    <h4>Spring / Summer</h4>
-    <h2>Upcoming Season</h2>
-    <span>Explore the latest collection</span>
-    <button class="white" onclick="location.href='shop.html'">Collection</button>
-  </div>
-</section>
+    <div class="fe-box">
+      <img src="img/features/onlineorder.png" alt="Online Order">
+      <h6>Online Order</h6>
+    </div>
 
-<section id="banner3">
-  <div class="banner-box"><h2>SEASONAL SALE</h2><h3>Winter Collection -50% OFF</h3></div>
-  <div class="banner-box banner-box2"><h2>NEW FOOTWEAR</h2><h3>Spring / Summer Collection</h3></div>
-  <div class="banner-box banner-box3"><h2>T-SHIRTS</h2><h3>New Trendy Prints</h3></div>
-</section>
+    <div class="fe-box">
+      <img src="img/features/savemoney.png" alt="Save Money">
+      <h6>Save Money</h6>
+    </div>
 
-<!-- Newsletter -->
-<section id="newsletter" class="section-p1">
-  <div>
-    <h4>Sign Up For Newsletters</h4>
-    <p>Get updates about our latest shop and <span>special offers.</span></p>
-  </div>
-  <form class="form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
-    <input type="email" placeholder="Your email address" required>
-    <button class="normal">Sign Up</button>
-  </form>
-</section>
+    <div class="fe-box">
+      <img src="img/features/promotions.png" alt="Promotions">
+      <h6>Promotions</h6>
+    </div>
 
-<!-- Footer -->
-<footer class="section-p1">
-  <div class="col">
-    <a href="#" class="logo">CARA</a>
-    <h4>Contact</h4>
-    <p><strong>Address:</strong> Mumbai, India</p>
-    <p><strong>Phone:</strong> +91 9876543210</p>
-    <p><strong>Hours:</strong> 10:00 - 18:00, Mon - Sat</p>
-  </div>
-  <div class="col">
-    <h4>About</h4>
-    <a href="about.html">About Us</a>
-    <a href="contact.html">Contact Us</a>
-    <a href="#">Privacy Policy</a>
-    <a href="#">Terms & Conditions</a>
-  </div>
-  <div class="col">
-    <h4>My Account</h4>
-    <a href="#">Sign In</a>
-    <a href="cart.html">View Cart</a>
-    <a href="#">My Wishlist</a>
-    <a href="#">Help</a>
-  </div>
-  <div class="copyright">
-    <p>© 2026 CARA. All Rights Reserved.</p>
-  </div>
-</footer>
+    <div class="fe-box">
+      <img src="img/features/happysell.png" alt="Happy Sell">
+      <h6>Happy Sell</h6>
+    </div>
 
-<script src="script.js"></script>
+    <div class="fe-box">
+      <img src="img/features/support247.png" alt="24/7 Support">
+      <h6>24/7 Support</h6>
+    </div>
+
+  </section>
+
+  <!-- FEATURED PRODUCTS -->
+  <section id="product1" class="section-p1">
+    <h2>Featured Products</h2>
+    <p>Our Collection</p>
+    <div class="pro-container" id="featured-products"></div>
+  </section>
+
+  <!-- BANNER -->
+  <section id="banner" class="section-m1">
+    <h4>Discover CARA</h4>
+    <h2>Refresh Your Wardrobe With <span>New Styles</span></h2>
+    <a href="shop.html" class="normal">Explore Collection</a>
+  </section>
+
+  <!-- NEW ARRIVALS -->
+  <section id="product1" class="section-p1">
+    <h2>New Arrivals</h2>
+    <p>Fresh Styles For You</p>
+    <div class="pro-container" id="new-products"></div>
+  </section>
+
+  <!-- PROMOTIONAL BANNERS -->
+  <section id="sm-banner" class="section-p1">
+
+    <div class="banner-box">
+      <h4>Everyday Fashion</h4>
+      <h2>Style Your Way</h2>
+      <span>Explore versatile wardrobe essentials.</span>
+      <a href="shop.html" class="normal">Shop Now</a>
+    </div>
+
+    <div class="banner-box banner-box2">
+      <h4>New Collection</h4>
+      <h2>Fresh Looks</h2>
+      <span>Find your next favourite outfit.</span>
+      <a href="shop.html" class="normal">Explore More</a>
+    </div>
+
+  </section>
+
+  <!-- SMALL BANNERS -->
+  <section id="banner3" class="section-p1">
+
+    <div class="banner-box">
+      <h2>Seasonal Styles</h2>
+      <h3>Explore New Looks</h3>
+    </div>
+
+    <div class="banner-box">
+      <h2>Casual Collection</h2>
+      <h3>Everyday Essentials</h3>
+    </div>
+
+    <div class="banner-box">
+      <h2>Fashion Picks</h2>
+      <h3>Made For Your Style</h3>
+    </div>
+
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section id="newsletter" class="section-p1">
+    <div>
+      <h4>Sign Up For Newsletter</h4>
+      <p>Get updates about our latest collections and offers.</p>
+    </div>
+
+    <form class="newsletter-form">
+      <input type="email" placeholder="Your email address" required>
+      <button type="submit" class="normal">Sign Up</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="section-p1">
+
+    <div class="col">
+      <h2 class="logo">CARA</h2>
+      <h4>Contact</h4>
+      <p><strong>Location:</strong> Mumbai, India</p>
+      <p><strong>Enquiries:</strong> Use our contact form</p>
+    </div>
+
+    <div class="col">
+      <h4>About</h4>
+      <a href="about.html">About Us</a>
+      <a href="blog.html">Style Journal</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+    <div class="col">
+      <h4>My Account</h4>
+      <a href="cart.html">View Cart</a>
+      <a href="shop.html">Continue Shopping</a>
+    </div>
+
+    <div class="copyright">
+      <p>© 2026 CARA. All Rights Reserved.</p>
+    </div>
+
+  </footer>
+
+  <script src="script.js"></script>
+
 </body>
-</html>
+  </html>
+                                                           
