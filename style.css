@@ -1268,3 +1268,21 @@ footer .copyright {
     }
 }
 
+/* FORCE 2-COLUMN FEATURES ON MOBILE */
+@media screen and (max-width: 768px) {
+    #feature {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 12px !important;
+        justify-content: stretch !important;
+        align-items: stretch !important;
+    }
+
+    #feature .fe-box {
+        width: 100% !important;
+        max-width: none !important;
+        min-width: 0 !important;
+        margin: 0 !important;
+    }
+}
+
