@@ -460,6 +460,7 @@ button.normal:hover,
     background: #e7d8ca;
 }
 
+
 /* THIRD BANNER SECTION */
 
 #banner3 {
@@ -471,16 +472,41 @@ button.normal:hover,
 
 #banner3 .banner-box {
     min-width: 200px;
-    min-height: 180px;
+    min-height: 220px;
     flex: 1;
-    background: #e9dfd3;
     align-items: center;
+    justify-content: center;
     text-align: center;
+    border-radius: 10px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+    color: #fff;
+    transition: 0.3s ease;
+}
+
+#banner3 .banner-box:nth-child(1) {
+    background-image: linear-gradient(#0004, #0004), url("img/banner/b1.jpg");
+}
+
+#banner3 .banner-box:nth-child(2) {
+    background-image: linear-gradient(#0004, #0004), url("img/banner/b2.jpg");
+}
+
+#banner3 .banner-box:nth-child(3) {
+    background-image: linear-gradient(#0004, #0004), url("img/banner/b3.jpg");
 }
 
 #banner3 .banner-box h2 {
-    font-size: 24px;
+    color: #fff;
+    font-size: 25px;
 }
+
+#banner3 .banner-box:hover {
+    transform: translateY(-5px);
+}
+
 
 /* NEWSLETTER */
 
