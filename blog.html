@@ -4,134 +4,178 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Blog - CARA</title>
+  <meta name="description" content="Explore fashion tips, outfit ideas and style inspiration at CARA.">
+  <title>Style Journal - CARA</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 
-<!-- Header -->
-<section id="header">
-  <a href="index.html" class="logo">CARA</a>
-  <nav>
-    <ul id="navbar">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="shop.html">Shop</a></li>
-      <li><a class="active" href="blog.html">Blog</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="contact.html">Contact</a></li>
-      <li><a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a></li>
-      <li id="close"><i class="fa-solid fa-xmark"></i></li>
-    </ul>
-  </nav>
-  <div id="mobile">
-    <i id="bar" class="fa-solid fa-bars"></i>
-  </div>
-</section>
-
-<!-- Page Header -->
-<section id="page-header">
-  <h2>#ReadMore</h2>
-  <p>Fashion inspiration, trends and style guides</p>
-</section>
-
-<!-- Blog Section -->
-<section class="section-p1 blog-content">
-
-  <article class="blog-post">
-    <p class="blog-date">09 December 2026 | FASHION</p>
-    <h2>How to Build Your Everyday Style</h2>
-    <p>
-      Creating your everyday style does not need to be complicated.
-      Start with comfortable basics, choose colours you enjoy and
-      add accessories to complete your look. A simple wardrobe can
-      help you create many stylish outfits.
-    </p>
-    <a href="shop.html">Explore Collection →</a>
-  </article>
-
-  <article class="blog-post">
-    <p class="blog-date">09 December 2026 | TRENDS</p>
-    <h2>Summer Fashion Trends</h2>
-    <p>
-      Light fabrics, relaxed fits and simple designs are great
-      choices for a summer wardrobe. Choose outfits that keep
-      you comfortable while looking stylish throughout the day.
-    </p>
-    <a href="shop.html">Shop Now →</a>
-  </article>
-
-  <article class="blog-post">
-    <p class="blog-date">09 December 2026 | STYLE GUIDE</p>
-    <h2>Tips for Choosing the Right Outfit</h2>
-    <p>
-      Think about the occasion, comfort and fit when choosing
-      an outfit. Select versatile pieces that can be styled in
-      different ways for different occasions.
-    </p>
-    <a href="shop.html">Discover More →</a>
-  </article>
-
-  <article class="blog-post">
-    <p class="blog-date">09 December 2026 | WARDROBE</p>
-    <h2>Building a Minimal Wardrobe</h2>
-    <p>
-      A minimal wardrobe focuses on versatile clothing pieces
-      that are easy to mix and match. Neutral colours and
-      timeless designs make everyday styling easier.
-    </p>
-    <a href="shop.html">View Products →</a>
-  </article>
-
-  <article class="blog-post">
-    <p class="blog-date">09 December 2026 | FASHION TIPS</p>
-    <h2>How Accessories Complete Your Look</h2>
-    <p>
-      Accessories can make even a simple outfit look special.
-      Watches, bags, jewellery and footwear add personality
-      and help you express your individual style.
-    </p>
-    <a href="shop.html">Explore More →</a>
-  </article>
-
-</section>
-
-<!-- Newsletter -->
-<section id="newsletter" class="section-p1">
-  <div>
-    <h4>Sign Up For Newsletters</h4>
-    <p>Get updates about our latest shop and
-      <span>special offers.</span>
-    </p>
-  </div>
-  <form class="form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
-    <input type="email" placeholder="Your email address" required>
-    <button class="normal">Sign Up</button>
-  </form>
-</section>
-
-<!-- Footer -->
-<footer class="section-p1">
-  <div class="col">
+  <!-- HEADER -->
+  <section id="header">
     <a href="index.html" class="logo">CARA</a>
-    <h4>Contact</h4>
-    <p>Mumbai, India</p>
-  </div>
-  <div class="col">
-    <h4>About</h4>
-    <a href="about.html">About Us</a>
-    <a href="contact.html">Contact Us</a>
-  </div>
-  <div class="col">
-    <h4>My Account</h4>
-    <a href="shop.html">Shop</a>
-    <a href="cart.html">View Cart</a>
-  </div>
-  <div class="copyright">
-    <p>© 2026 CARA. All Rights Reserved.</p>
-  </div>
-</footer>
 
-<script src="script.js"></script>
+    <div>
+      <ul id="navbar">
+        <li><button id="close" aria-label="Close menu">×</button></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a class="active" href="blog.html">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      </ul>
+    </div>
+
+    <div id="mobile">
+      <a href="cart.html">Cart</a>
+      <button id="bar" aria-label="Open menu">☰</button>
+    </div>
+  </section>
+
+  <!-- PAGE BANNER -->
+  <section id="page-header" class="blog-header">
+    <h2>Style Journal</h2>
+    <p>Fashion ideas, tips and everyday inspiration.</p>
+  </section>
+
+  <!-- BLOG POSTS -->
+  <section id="blog" class="section-p1">
+
+    <div class="blog-box">
+      <div class="blog-img">
+        <img src="img/blog/b1.jpg" alt="Everyday wardrobe inspiration">
+      </div>
+
+      <div class="blog-details">
+        <h4>Build Your Everyday Wardrobe</h4>
+        <p>
+          A well-planned wardrobe starts with versatile essentials.
+          Choose pieces that are comfortable, easy to style and
+          suitable for different occasions.
+        </p>
+        <a href="shop.html">Explore Collection</a>
+      </div>
+
+      <h1>01</h1>
+    </div>
+
+    <div class="blog-box">
+      <div class="blog-img">
+        <img src="img/blog/b2.jpg" alt="Summer fashion inspiration">
+      </div>
+
+      <div class="blog-details">
+        <h4>Easy Outfits For Sunny Days</h4>
+        <p>
+          Comfortable fabrics, relaxed fits and light colours can
+          make summer dressing simple. Create outfits that help
+          you feel comfortable throughout the day.
+        </p>
+        <a href="shop.html">Explore Collection</a>
+      </div>
+
+      <h1>02</h1>
+    </div>
+
+    <div class="blog-box">
+      <div class="blog-img">
+        <img src="img/blog/b3.jpg" alt="Casual shirt styling">
+      </div>
+
+      <div class="blog-details">
+        <h4>Style One Shirt In Different Ways</h4>
+        <p>
+          Try pairing the same shirt with different bottoms,
+          layering it or rolling up the sleeves. Small changes
+          can create a completely different look.
+        </p>
+        <a href="shop.html">Explore Collection</a>
+      </div>
+
+      <h1>03</h1>
+    </div>
+
+    <div class="blog-box">
+      <div class="blog-img">
+        <img src="img/blog/b4.jpg" alt="Clothing care tips">
+      </div>
+
+      <div class="blog-details">
+        <h4>Take Care Of Your Clothes</h4>
+        <p>
+          Read garment care labels, wash clothes carefully and
+          store them properly. Simple habits can help maintain
+          the look and quality of your favourite outfits.
+        </p>
+        <a href="shop.html">Explore Collection</a>
+      </div>
+
+      <h1>04</h1>
+    </div>
+
+    <div class="blog-box">
+      <div class="blog-img">
+        <img src="img/blog/b5.jpg" alt="Personal fashion style">
+      </div>
+
+      <div class="blog-details">
+        <h4>Find Your Personal Style</h4>
+        <p>
+          Fashion is a way to express yourself. Experiment with
+          different combinations, discover what you enjoy and
+          choose outfits that feel like you.
+        </p>
+        <a href="shop.html">Explore Collection</a>
+      </div>
+
+      <h1>05</h1>
+    </div>
+
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section id="newsletter" class="section-p1">
+    <div>
+      <h4>Sign Up For Newsletter</h4>
+      <p>Get updates about our latest collections and offers.</p>
+    </div>
+
+    <form class="newsletter-form">
+      <input type="email" placeholder="Your email address" required>
+      <button type="submit" class="normal">Sign Up</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="section-p1">
+
+    <div class="col">
+      <h2 class="logo">CARA</h2>
+      <h4>Contact</h4>
+      <p><strong>Location:</strong> Mumbai, India</p>
+      <p><strong>Enquiries:</strong> Use our contact form</p>
+    </div>
+
+    <div class="col">
+      <h4>About</h4>
+      <a href="about.html">About Us</a>
+      <a href="blog.html">Style Journal</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+    <div class="col">
+      <h4>My Account</h4>
+      <a href="cart.html">View Cart</a>
+      <a href="shop.html">Continue Shopping</a>
+    </div>
+
+    <div class="copyright">
+      <p>© 2026 CARA. All Rights Reserved.</p>
+    </div>
+
+  </footer>
+
+  <script src="script.js"></script>
+
 </body>
 </html>
