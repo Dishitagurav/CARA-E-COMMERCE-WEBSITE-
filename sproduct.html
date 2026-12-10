@@ -4,68 +4,95 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Product Details - Cara</title>
+  <meta name="description" content="View product details and shop your favourite CARA styles.">
+  <title>Product Details - CARA</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
-<section id="header">
-  <a href="index.html" class="logo">CARA</a>
-  <nav><ul id="navbar">
-    <li><a href="index.html">Home</a></li>
-    <li><a class="active" href="shop.html">Shop</a></li>
-    <li><a href="blog.html">Blog</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="contact.html">Contact</a></li>
-    <li><a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a></li>
-    <li id="close"><i class="fa-solid fa-xmark"></i></li>
-  </ul></nav>
-  <div id="mobile"><i id="bar" class="fa-solid fa-bars"></i></div>
-</section>
 
-<section id="product-details" class="section-p1">
-  <div class="single-image">
-    <img id="detail-image" src="img/products/f1.jpg" alt="Product">
-  </div>
-  <div class="single-details">
-    <p>Home / T-Shirt</p>
-    <h4 id="detail-name">Product Name</h4>
-    <h2 id="detail-price">$78</h2>
-    <select>
-      <option>Select Size</option>
-      <option>Small</option>
-      <option>Medium</option>
-      <option>Large</option>
-      <option>XL</option>
-    </select>
-    <input id="quantity" type="number" value="1" min="1">
-    <button class="normal" id="add-button">Add To Cart</button>
-    <h4>Product Details</h4>
-    <p>Explore our stylish and comfortable fashion collection. Made for everyday wear with a modern look and comfortable fit.</p>
-  </div>
-</section>
+  <!-- HEADER -->
+  <section id="header">
+    <a href="index.html" class="logo">CARA</a>
 
-<footer class="section-p1">
-  <div class="col"><a href="index.html" class="logo">CARA</a><h4>Contact</h4><p>Mumbai, India</p></div>
-  <div class="col"><h4>About</h4><a href="about.html">About Us</a><a href="contact.html">Contact Us</a></div>
-  <div class="col"><h4>My Account</h4><a href="cart.html">View Cart</a><a href="shop.html">Shop</a></div>
-  <div class="copyright"><p>© 2026 Cara. All Rights Reserved.</p></div>
-</footer>
+    <div>
+      <ul id="navbar">
+        <li><button id="close" aria-label="Close menu">×</button></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      </ul>
+    </div>
 
-<script src="script.js"></script>
-<script>
-const params = new URLSearchParams(location.search);
-const index = Number(params.get("id") || 0);
-const product = window.products[index] || window.products[0];
+    <div id="mobile">
+      <a href="cart.html">Cart</a>
+      <button id="bar" aria-label="Open menu">☰</button>
+    </div>
+  </section>
 
-document.getElementById("detail-image").src = product.image;
-document.getElementById("detail-name").textContent = product.name;
-document.getElementById("detail-price").textContent = "$" + product.price;
+  <!-- PRODUCT DETAILS -->
+  <section id="prodetails" class="section-p1">
 
-document.getElementById("add-button").addEventListener("click", () => {
-  const quantity = Math.max(1, Number(document.getElementById("quantity").value) || 1);
-  addToCart(index, quantity);
-});
-</script>
+    <div class="single-pro-image">
+      <img
+        src="img/products/f1.jpg"
+        width="100%"
+        id="MainImg"
+        alt="CARA product"
+      >
+    </div>
+
+    <div class="single-pro-details" id="product-detail">
+      <!-- Product details will load using script.js -->
+    </div>
+
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section id="newsletter" class="section-p1">
+    <div>
+      <h4>Sign Up For Newsletter</h4>
+      <p>Get updates about our latest collections and offers.</p>
+    </div>
+
+    <form class="newsletter-form">
+      <input type="email" placeholder="Your email address" required>
+      <button type="submit" class="normal">Sign Up</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="section-p1">
+
+    <div class="col">
+      <h2 class="logo">CARA</h2>
+      <h4>Contact</h4>
+      <p><strong>Location:</strong> Mumbai, India</p>
+      <p><strong>Enquiries:</strong> Use our contact form</p>
+    </div>
+
+    <div class="col">
+      <h4>About</h4>
+      <a href="about.html">About Us</a>
+      <a href="blog.html">Style Journal</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+    <div class="col">
+      <h4>My Account</h4>
+      <a href="cart.html">View Cart</a>
+      <a href="shop.html">Continue Shopping</a>
+    </div>
+
+    <div class="copyright">
+      <p>© 2026 CARA. All Rights Reserved.</p>
+    </div>
+
+  </footer>
+
+  <script src="script.js"></script>
+
 </body>
 </html>
