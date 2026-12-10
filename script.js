@@ -84,8 +84,10 @@ function createProductCard(product) {
          class="cart"
          aria-label="View ${product.name}"
          onclick="event.stopPropagation()">
-
-        <i class="fa-solid fa-bag-shopping"></i>
+<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M5 8h14l1 13H4L5 8z"/>
+  <path d="M9 8a3 3 0 0 1 6 0"/>
+</svg>
 
       </a>
 
