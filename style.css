@@ -1317,4 +1317,12 @@ footer .copyright {
         z-index: 1002;
     }
 }
+.pro .cart {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
 
+.pro .cart svg {
+    display: block;
+}
